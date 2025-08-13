@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine de Afiliados</title>
+    <!-- Inclui o Tailwind CSS para um design responsivo e moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração de fontes -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Fundo cinza claro */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Cabeçalho do Site -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-800">Sua Vitrine de Afiliados</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#produtos" class="text-gray-600 hover:text-indigo-600 transition-colors duration-200">Produtos</a>
+                <a href="#plataformas" class="text-gray-600 hover:text-indigo-600 transition-colors duration-200">Plataformas</a>
+                <a href="#" class="text-gray-600 hover:text-indigo-600 transition-colors duration-200">Contato</a>
+            </nav>
+            <button class="md:hidden p-2 rounded-md text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <!-- Ícone de Menu (Hambúrguer) -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Seção de Destaque / Herói -->
+    <section class="bg-indigo-600 text-white py-20 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+                Encontre as Melhores Ofertas!
+            </h2>
+            <p class="text-xl md:text-2xl mb-8">
+                Seleção exclusiva de produtos da Amazon, Shopee, Mercado Livre e muito mais.
+            </p>
+            <a href="#produtos" class="bg-white text-indigo-600 font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-gray-100 transition-colors duration-200">
+                Explorar Produtos
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção de Produtos -->
+    <section id="produtos" class="py-16 px-4">
+        <div class="container mx-auto">
+            <h3 class="text-3xl font-bold text-gray-800 text-center mb-12">Nossos Produtos em Destaque</h3>
+
+            <!-- Grid de Produtos -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Os cartões de produto serão inseridos aqui pelo JavaScript ou podem ser adicionados manualmente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Plataformas -->
+    <section id="plataformas" class="bg-white py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold text-gray-800 mb-8">Trabalhamos com as Maiores Plataformas</h3>
+            <div class="flex flex-wrap justify-center items-center gap-8">
+                <img src="https://placehold.co/150x50/e2e8f0/64748b?text=Amazon" alt="Logo da Amazon" class="h-12 w-auto filter grayscale opacity-75 hover:opacity-100 transition-opacity duration-200">
+                <img src="https://placehold.co/150x50/e2e8f0/64748b?text=Shopee" alt="Logo da Shopee" class="h-12 w-auto filter grayscale opacity-75 hover:opacity-100 transition-opacity duration-200">
+                <img src="https://placehold.co/150x50/e2e8f0/64748b?text=Mercado+Livre" alt="Logo do Mercado Livre" class="h-12 w-auto filter grayscale opacity-75 hover:opacity-100 transition-opacity duration-200">
+                <img src="https://placehold.co/150x50/e2e8f0/64748b?text=Magazine+Luiza" alt="Logo da Magazine Luiza" class="h-12 w-auto filter grayscale opacity-75 hover:opacity-100 transition-opacity duration-200">
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-white py-8 px-4">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 Sua Vitrine de Afiliados. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script para Carregar Produtos Dinamicamente -->
+    <script>
+        const products = [
+            {
+                name: 'Fone de Ouvido Bluetooth',
+                description: 'Qualidade de som superior e bateria de longa duração. Perfeito para o dia a dia e para prática de esportes.',
+                image: 'https://placehold.co/400x300/a855f7/ffffff?text=Fone+de+Ouvido',
+                affiliateUrl: 'https://www.amazon.com.br/dp/B08L7L3R9T?tag=SEU-ID-AFILIADO', // Substitua pelo seu link
+            },
+            {
+                name: 'Caixa de Som Portátil',
+                description: 'Som potente e design compacto. Leve a festa para onde quiser com esta caixa de som robusta.',
+                image: 'https://placehold.co/400x300/ec4899/ffffff?text=Caixa+de+Som',
+                affiliateUrl: 'https://www.shopee.com.br/product/12345?af_link=SEU-ID-AFILIADO', // Substitua pelo seu link
+            },
+            {
+                name: 'Smartwatch Esportivo',
+                description: 'Monitore sua saúde, passos, e receba notificações. Design elegante e à prova d\'água.',
+                image: 'https://placehold.co/400x300/22d3ee/ffffff?text=Smartwatch',
+                affiliateUrl: 'https://www.mercadolivre.com.br/p/MLB12345?af_link=SEU-ID-AFILIADO', // Substitua pelo seu link
+            },
+            {
+                name: 'Cadeira de Escritório Ergonômica',
+                description: 'Conforto e suporte para longas horas de trabalho. Ajustável e com design moderno para seu home office.',
+                image: 'https://placehold.co/400x300/f59e0b/ffffff?text=Cadeira',
+                affiliateUrl: 'https://www.amazon.com.br/dp/B07QGFV89N?tag=SEU-ID-AFILIADO', // Substitua pelo seu link
+            },
+            {
+                name: 'Laptop Gamer Ultrasslim',
+                description: 'Desempenho máximo para jogos e multitarefa. Design leve e tela com alta taxa de atualização.',
+                image: 'https://placehold.co/400x300/3b82f6/ffffff?text=Laptop+Gamer',
+                affiliateUrl: 'https://www.amazon.com.br/dp/B08V8V1L2F?tag=SEU-ID-AFILIADO', // Substitua pelo seu link
+            },
+            {
+                name: 'Kit de Ferramentas Completo',
+                description: 'Ideal para reparos e projetos de DIY. O kit inclui chaves, alicates e mais, tudo em uma maleta compacta.',
+                image: 'https://placehold.co/400x300/10b981/ffffff?text=Kit+Ferramentas',
+                affiliateUrl: 'https://www.shopee.com.br/product/67890?af_link=SEU-ID-AFILIADO', // Substitua pelo seu link
+            },
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const productGrid = document.getElementById('product-grid');
+            products.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'bg-white rounded-xl shadow-lg overflow-hidden transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl';
+                productCard.innerHTML = `
+                    <img src="${product.image}" alt="Imagem do produto: ${product.name}" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-2">${product.name}</h4>
+                        <p class="text-gray-600 text-sm mb-4">${product.description}</p>
+                        <a href="${product.affiliateUrl}" target="_blank" class="block w-full text-center bg-indigo-600 text-white font-bold py-3 px-4 rounded-full transition-colors duration-200 hover:bg-indigo-700">
+                            Comprar Agora
+                        </a>
+                    </div>
+                `;
+                productGrid.appendChild(productCard);
+            });
+        });
+    </script>
+</body>
+</html>
